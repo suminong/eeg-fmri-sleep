@@ -130,7 +130,7 @@ def correct_file(vhdr: Path) -> dict:
     std_a = float(np.median(raw_c.get_data(picks="eeg").std(axis=1)) * 1e6)
 
     save_qc_figure(vhdr.stem, f_b, psd_b, f_a, psd_a, trace_b, sf, trace_a)
- 
+  
     return {
         "file": vhdr.stem,
         "n_volumes": len(onsets),
