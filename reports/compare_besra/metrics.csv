@@ -1,0 +1,4 @@
+version,median_channel_sd_uv,slice_peak_ratio_oz,delta_power_oz,theta_power_oz,alpha_power_oz,sigma_power_oz,beta_power_oz
+ours,25.1,1.31,31.1,40.54,36.05,32.61,4.13
+ours_linked_mastoids,24.2,3.13,17.74,15.27,2.87,0.74,0.61
+besra,16.3,1.02,16.05,18.1,23.47,9.7,1.85

@@ -87,3 +87,8 @@ Checked on sub-01 and sub-23 with `scripts/inspect_dataset.py`.
 - **Preserved bands:** power below 15 Hz is unchanged by the correction.
 - **Residual scanner peaks** near 38 to 48 Hz (not slice harmonics) are removed by the 35 Hz low-pass.
 - **Limitation:** in several runs the slice peak ratio drops below 1, suggesting slight over-subtraction near 16.7 Hz. This is close to the sleep spindle band (12 to 16 Hz) and should be checked before any spindle analysis.
+
+## Cross-check: gradient correction against the besra pipeline
+On sub-01 sleep run-1, using besra's own R-peak detector (1,215 beats), the O1 heartbeat-locked peak-to-peak amplitude after our gradient correction is 86.8 uV, matching besra's reported pre-BCG value of 86.9 uV. Their final output reproduces their reported post-BCG value of 3.6 uV.
+
+The same metric is sensitive to the R-peak detector: with MNE's default detector (1,268 beats), the values become 46.1 uV (ours, gradient only) and 8.2 uV (besra, after BCG). Because AAS removes the average waveform at the same peaks used for evaluation, the post-correction value is near zero by construction. A held-out or signal-injection evaluation is needed to measure true residual pulse artifact.
