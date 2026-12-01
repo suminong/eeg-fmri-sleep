@@ -100,3 +100,8 @@ AAS templates (21 beats, -0.25 to +0.75 RR, as in besra) were built either from 
 - **Post- vs pre-R-peak signal size** (40 to 320 ms vs -180 to -20 ms): 1.29 at O1 before correction against a random-time control of 1.01, so the metric detects the pulse artifact. After correction it falls to 1.05 (in-sample) and 1.09 (held-out), within the control's spread (1.04 to 1.07), so the two cannot be distinguished with one run.
 - **Open question:** the held-out post/pre ratio drops to 0.93 in the median channel, below its control, possibly from over-subtraction or from fixed-length segments overlapping the next beat when RR varies.
 - An earlier version of this metric, comparing full one-RR segments with random segments, could not separate locked from unlocked signal and was discarded.
+
+## Feasibility: hemispheric asymmetry across sleep runs (2026-12)
+- Comparing the first and last sleep runs requires enough N2 in both. Only 3 of 31 subjects have at least 6 N2 epochs (3 min) in each, and 5 at a 3-epoch threshold, so this design is not feasible.
+- Observed pattern (not a conclusion): median latency to any sleep falls from 3.0 min in sleep run 1 to about 0.5 min from run 3, and median N2 rises from 0 to 4 epochs. This is confounded by carry-over (later runs often start asleep), accumulating sleepiness, and fewer subjects in later runs.
+- A between-subject alternative (N2 asymmetry pooled over runs vs sleep-onset latency in run 1) has about 16 to 23 subjects, but the original effect was reported in slow-wave sleep only and in source space, which this dataset cannot easily match.
