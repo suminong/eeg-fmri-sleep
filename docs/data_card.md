@@ -62,6 +62,7 @@ Timing checks passed: every session has contiguous 30-s epochs and the expected 
 
 ## Known issues in the EEG files
 Checked on sub-01 and sub-23 with `scripts/inspect_dataset.py`.
+- **Cross-check with an independent pipeline.** Applying the besra pipeline's label-parsing logic to the same files reproduces our counts exactly (W 3,344, N1 2,148, N2 1,325, N3 42). Their documentation reports W 3,343 because that count was written into their pre-registration (2026-10-22 15:09) about five hours before they fixed the malformed sub-32 row (sleep run-1, 810 s, stage W; commit f0b9cd8, 20:09). That row is the only epoch where the counts differ.
 
 - **Raw signal.** Median channel SD is 680 to 1080 uV, far above normal EEG, confirming that gradient artifacts are present.
 - **Triggers are clean.** Every run has the expected number of `R128` triggers (286 rest, 429 sleep), all spaced exactly 2.1 s. The TR is an integer number of samples (10500), and the recording is synchronized to the scanner clock (`SyncStatus/Sync On`), which suits average artifact subtraction.
