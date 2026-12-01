@@ -92,3 +92,11 @@ Checked on sub-01 and sub-23 with `scripts/inspect_dataset.py`.
 On sub-01 sleep run-1, using besra's own R-peak detector (1,215 beats), the O1 heartbeat-locked peak-to-peak amplitude after our gradient correction is 86.8 uV, matching besra's reported pre-BCG value of 86.9 uV. Their final output reproduces their reported post-BCG value of 3.6 uV.
 
 The same metric is sensitive to the R-peak detector: with MNE's default detector (1,268 beats), the values become 46.1 uV (ours, gradient only) and 8.2 uV (besra, after BCG). Because AAS removes the average waveform at the same peaks used for evaluation, the post-correction value is near zero by construction. A held-out or signal-injection evaluation is needed to measure true residual pulse artifact.
+
+### Held-out evaluation of BCG correction (sub-01 sleep run-1)
+AAS templates (21 beats, -0.25 to +0.75 RR, as in besra) were built either from all beats (in-sample, as usual) or from even beats only and evaluated on odd beats (held-out).
+
+- **Average heartbeat-locked waveform** (peak-to-peak): 1.7 uV in-sample vs 5.7 uV held-out at O1 (6.5 uV median across channels). The usual in-sample metric understates the residual by about 3 to 4 times, consistent with the R-peak detector comparison above.
+- **Post- vs pre-R-peak signal size** (40 to 320 ms vs -180 to -20 ms): 1.29 at O1 before correction against a random-time control of 1.01, so the metric detects the pulse artifact. After correction it falls to 1.05 (in-sample) and 1.09 (held-out), within the control's spread (1.04 to 1.07), so the two cannot be distinguished with one run.
+- **Open question:** the held-out post/pre ratio drops to 0.93 in the median channel, below its control, possibly from over-subtraction or from fixed-length segments overlapping the next beat when RR varies.
+- An earlier version of this metric, comparing full one-RR segments with random segments, could not separate locked from unlocked signal and was discarded.

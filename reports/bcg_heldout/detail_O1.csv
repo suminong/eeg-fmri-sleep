@@ -1,0 +1,4 @@
+condition,avg_p2p_uv,post_pre_ratio,control_post_pre
+before correction (test beats),84.66520001312665,1.2859640427618464,1.0054192892373919
+in-sample (same beats build and test),1.674831695883776,1.0541726612286704,1.0689420212573975
+"held-out (train even, test odd, 11 beats)",5.714476502961944,1.0868815970606676,1.0377446619866428
