@@ -1,0 +1,3 @@
+file,scope,n_beats,n_eval,before,standard,loo,even_odd,floor_median,floor_95
+sub-01_task-sleep_run-1_eeg_desc-gac_raw.fif,O1,1215,607,84.67,3.05,3.14,5.71,4.69,6.56
+sub-01_task-sleep_run-1_eeg_desc-gac_raw.fif,median_channels,1215,607,74.93,3.55,3.73,6.46,4.72,6.9

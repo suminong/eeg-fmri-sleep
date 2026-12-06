@@ -1,0 +1,5 @@
+file,scope,n_beats,n_eval,before,standard,loo,even_odd,adaptive,sham_standard_med,sham_standard_95,sham_loo_med,sham_loo_95,sham_even_odd_med,sham_even_odd_95,sham_adaptive_med,sham_adaptive_95
+sub-23_task-sleep_run-2_eeg_desc-gac_raw.fif,O1,873,436,108.59,14.62,15.51,21.29,20.39,5.78,9.07,6.04,9.71,11.37,17.78,5.45,8.95
+sub-23_task-sleep_run-2_eeg_desc-gac_raw.fif,median_channels,873,436,64.85,7.91,8.15,9.82,8.86,3.45,4.53,3.69,4.77,6.91,9.04,3.63,4.5
+sub-23_task-sleep_run-7_eeg_desc-gac_raw.fif,O1,745,372,125.66,8.72,9.1,15.16,8.79,8.01,9.58,8.49,10.08,14.99,18.81,7.91,9.36
+sub-23_task-sleep_run-7_eeg_desc-gac_raw.fif,median_channels,745,372,68.44,5.47,5.65,9.98,5.47,4.27,6.09,4.49,6.39,8.55,11.19,4.38,6.45
