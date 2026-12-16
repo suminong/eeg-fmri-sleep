@@ -1,3 +1,4 @@
+# Note: invalid design (evaluates on beats used for the template); kept for reference.
 """Heartbeat-locked residual within each fifth of a run, to see whether residual is episodic."""
 import sys
 from pathlib import Path
