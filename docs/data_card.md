@@ -86,7 +86,7 @@ Raw-signal checks on sub-01 and sub-23 with `scripts/inspect_dataset.py`; gradie
 Not yet part of this pipeline; evaluated on besra's 21-beat AAS implementation in 80 runs. Summary (details in `docs/bcg_evaluation.md`):
 - The heartbeat-locked residual (peak-to-peak, averaged over odd- and even-beat evaluation) is compared with a sham-beat null on the BCG-cleaned signal.
 - Removing only the inserted beats, with all other beat times unchanged, lowers the channel-median residual by a median of 19% in runs with detection errors (6.49 to 5.05 uV, Wilcoxon p < 0.001) and leaves clean runs unchanged (5.07 to 4.90 uV, p = 0.45). The drop grows with the share of short RR intervals (Spearman rho = -0.61). Excluding sub-24 gives the same result (-16%, p < 0.001).
-- The sham-beat null does not identify detection-error runs on its own: 25 of 41 clean runs remain above its 95th percentile. 21-beat AAS leaves residual above the noise floor in many runs even with correct R-peaks.
+- The sham-beat null does not identify detection-error runs on its own (O1): it flags 36 of 39 error runs but also 26 of 41 clean runs with besra's peaks (specificity 0.37), and 25 of 41 clean runs after the fix (0.39). 21-beat AAS leaves residual above the noise floor in many runs even with correct R-peaks.
 - R-peak timing precision (which point of each QRS is marked) has not been evaluated.
 
 ## Limitations
